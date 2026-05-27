@@ -1,0 +1,43 @@
+{
+    "best_model_name": "LR",
+    "internal_test_auc": 0.7835308921000537,
+    "best_cv_auc": null,
+    "optimal_threshold": "0.475",
+    "performance": {
+        "Model": "LR",
+        "AUC (95% CI)": "0.784 (0.756-0.814)",
+        "AUC_External": 0.757,
+        "Threshold": "0.475",
+        "Youden Index": "0.424",
+        "Sensitivity": "0.706",
+        "Specificity": "0.718",
+        "PPV": "0.614",
+        "NPV": "0.794",
+        "F1-score": "0.657",
+        "Accuracy": "0.713",
+        "Brier Score": "0.189"
+    },
+    "best_params": {
+        "class_weight": "balanced",
+        "max_iter": 2000,
+        "random_state": 123
+    },
+    "selected_features": [
+        "Gender",
+        "Rural",
+        "Life Satisfaction",
+        "ADL status",
+        "IADL status",
+        "Cognition Total",
+        "Sleep time at night",
+        "Chronic Disease Count"
+    ],
+    "target": "Depression Status",
+    "output_files": {
+        "model_bundle": "best_model_bundle.joblib",
+        "summary_csv": "best_model_summary.csv",
+        "summary_json": "best_model_info.json",
+        "all_hyperparameters": "Table_S4_Optimal_Hyperparameters.csv",
+        "all_metrics": "4_Model_Performance_Metrics.csv"
+    }
+}

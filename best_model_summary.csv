@@ -1,0 +1,2 @@
+﻿Best_Model,Internal_Test_AUC,Best_CV_AUC,Optimal_Threshold,AUC_95CI,AUC_External,Selected_Features,Best_Params
+LR,0.7835,,0.475,0.784 (0.756-0.814),0.757,"Gender, Rural, Life Satisfaction, ADL status, IADL status, Cognition Total, Sleep time at night, Chronic Disease Count","{""class_weight"": ""balanced"", ""max_iter"": 2000, ""random_state"": 123}"
