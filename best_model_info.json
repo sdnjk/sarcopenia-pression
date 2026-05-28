@@ -1,6 +1,6 @@
 {
     "best_model_name": "LR",
-    "internal_test_auc": 0.7835308921000537,
+    "internal_test_auc": 0.7835389066544847,
     "best_cv_auc": null,
     "optimal_threshold": "0.475",
     "performance": {
@@ -32,12 +32,23 @@
         "Sleep time at night",
         "Chronic Disease Count"
     ],
+    "lasso_selected_features": [
+        "Gender",
+        "Rural",
+        "Life Satisfaction",
+        "ADL status",
+        "IADL status",
+        "Cognition Total",
+        "Sleep time at night",
+        "Chronic Disease Count"
+    ],
     "target": "Depression Status",
     "output_files": {
         "model_bundle": "best_model_bundle.joblib",
         "summary_csv": "best_model_summary.csv",
         "summary_json": "best_model_info.json",
         "all_hyperparameters": "Table_S4_Optimal_Hyperparameters.csv",
-        "all_metrics": "4_Model_Performance_Metrics.csv"
+        "all_metrics": "4_Model_Performance_Metrics.csv",
+        "lasso_selected_features": "LASSO_Final_Selected_Features.csv"
     }
 }
